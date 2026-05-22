@@ -1,0 +1,17 @@
+Search Space
+Startin Position: 0
+Target: 0, Item: 2, Quantity: 1
+Target: 1, Item: 1, Quantity: 3
+Target: 2, Item: 4, Quantity: 9
+Target: 3, Item: 2, Quantity: 7
+Target: 4, Item: 4, Quantity: 9
+Target: 5, Item: 4, Quantity: 16
+Position: 0, Items: [0, -1, 4, 3, 3, -1, 3, -1, 4, 1, 4, 1, -1]
+Position: 1, Items: [0, 4, 2, 4]
+Position: 2, Items: [2, 0, 0, 2]
+Position: 3, Items: [4, 0, 2, 3, 2, 4, 1, 4, 3, 3, 4, 2, 0, 4, 0]
+Position: 4, Items: [3, 0]
+Position: 5, Items: [2, 1, 2, 0, 1, 4, 1, 1, 1, 4, 3, 0, 0, 2, 4]
+Position: 6, Items: [0, 2, 4, 2, 0, 4, 2, 4, 1, 4, 4, 4, 2, 3, 0]
+Position: 7, Items: [2, 4, 1, 2, 1, 1, 1, 0, 4, 2, 3, 0]
+(Position: 0, Target: 0, Item: 2), (Position: 0, Target: 0, Item: 2), (Position: 0, Target: 0, Item: 2), (Position: 0, Target: 0, Item: 2), 
